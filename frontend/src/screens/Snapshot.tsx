@@ -50,6 +50,7 @@ export default function SnapShotDetect() {
       } as any);
 
       const rfRes = await fetch(url, { method: "POST", body: formData });
+      if (!rfRes.ok) throw new Error(`Detection failed: ${rfRes.status}`);
       const data = await rfRes.json();
 
       if (Array.isArray(data?.predictions) && data.predictions.length > 0) {
