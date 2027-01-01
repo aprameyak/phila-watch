@@ -1,7 +1,6 @@
 import os
 import json
 from dotenv import load_dotenv
-from mistralai import Mistral
 from cerebras.cloud.sdk import Cerebras
 from utils import danger_scores
 

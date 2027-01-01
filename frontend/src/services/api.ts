@@ -134,22 +134,6 @@ export interface CreateUserDataRequest {
   badges?: string[];
 }
 
-export interface UpdateUserDataRequest {
-  total_submissions?: number;
-  last_submission_date?: string;
-  submission_types?: Record<string, number>;
-  total_photos_submitted?: number;
-  reports_resolved?: number;
-  reports_pending?: number;
-  streak_days?: number;
-  longest_streak?: number;
-  last_activity_date?: string;
-  level?: number;
-  experience_points?: number;
-  achievements?: string[];
-  badges?: string[];
-}
-
 export interface User {
   id: string;
   username: string;

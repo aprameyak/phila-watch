@@ -1,8 +1,6 @@
 from rate import get_rating
 from flask import Flask, request, jsonify
 import pandas as pd
-import requests
-import threading
 from score import score_single
 import os
 from dotenv import load_dotenv

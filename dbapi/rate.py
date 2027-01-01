@@ -1,11 +1,8 @@
 import pandas as pd
-import os
 import json
 from math import hypot, cos, radians
 from score import generate
 from utils import danger_scores
-from score import generate
-from datetime import datetime
 
 def meters_dist(lat1, lat2, lon1, lon2):
     dx = (lon2 - lon1) * 111_320 * cos(radians((lat1 + lat2)/2))

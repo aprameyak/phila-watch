@@ -1,16 +1,14 @@
 from fastapi import FastAPI, HTTPException, Depends
 from fastapi.middleware.cors import CORSMiddleware
-from motor.motor_asyncio import AsyncIOMotorDatabase
 from typing import List
 import uvicorn
 import os
 from dotenv import load_dotenv
 from bson import ObjectId
-from datetime import datetime, timedelta
+from datetime import datetime
 import bcrypt
 
-from database import get_collection, collection, get_user_reports_collection, user_reports_collection, get_user_data_collection, user_data_collection, get_users_collection, users_collection
-from models import CrimeIncident, UserReport, UserData, User
+from database import collection, user_reports_collection, user_data_collection, users_collection
 from schemas import CrimeIncidentCreate, CrimeIncidentResponse, UserReportCreate, UserReportResponse, UserDataCreate, UserDataResponse, UserDataUpdate, UserRegister, UserLogin, UserResponse
 
 load_dotenv()
