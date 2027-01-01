@@ -1,4 +1,4 @@
-cerebras_cloud_sdk
-pandas 
+requests
+pandas
 flask
 python-dotenv
